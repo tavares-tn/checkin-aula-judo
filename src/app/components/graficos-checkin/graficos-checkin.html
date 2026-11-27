@@ -1,0 +1,19 @@
+<section class="container py-5">
+  <div class="mb-4">
+    <h1 class="h3 mb-1">Gráficos Check-in</h1>
+    <p class="text-body-secondary mb-0">Quantidade de alunos por aula.</p>
+  </div>
+
+  @if (carregando()) {
+    <p role="status">Carregando gráfico...</p>
+  } @else if (erro()) {
+    <div class="alert alert-danger" role="alert">{{ erro() }}</div>
+  } @else if (totalAulas() === 0) {
+    <div class="alert alert-info" role="status">Nenhuma aula cadastrada para exibir no gráfico.</div>
+  } @else {
+    <div class="grafico-container">
+      <canvas #grafico role="img" aria-label="Gráfico de barras com a quantidade de alunos por aula">
+      </canvas>
+    </div>
+  }
+</section>

@@ -8,6 +8,7 @@ import { AulaEdicao } from './components/aula-edicao/aula-edicao';
 import { AulaLista } from './components/aula-lista/aula-lista';
 import { CheckinAluno } from './components/checkin-aluno/checkin-aluno';
 import { CheckinVisualizar } from './components/checkin-visualizar/checkin-visualizar';
+import { GraficosCheckin } from './components/graficos-checkin/graficos-checkin';
 
 export const routes: Routes = [
   { path: '', component: Home, title: 'Início' },
@@ -19,5 +20,6 @@ export const routes: Routes = [
   { path: 'aulas/editar/:id', component: AulaEdicao, title: 'Editar aula' },
   { path: 'checkin-aluno', component: CheckinAluno, title: 'Check-in do aluno' },
   { path: 'checkin-visualizar', component: CheckinVisualizar, title: 'Check-ins realizados' },
+  { path: 'graficos-checkin', component: GraficosCheckin, title: 'Gráficos de check-in' },
   { path: '**', redirectTo: '' },
 ];
