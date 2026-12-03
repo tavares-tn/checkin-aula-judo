@@ -303,7 +303,3 @@ Este documento descreve os componentes Angular do sistema, suas responsabilidade
 - Mantém os check-ins em um signal Angular.
 - Permite excluir um check-in pelo identificador.
 
-
-
-
-- [Documentação dos componentes](docs/COMPONENTES.md)
